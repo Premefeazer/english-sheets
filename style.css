@@ -54,7 +54,8 @@ img.card-cover { padding: 0; }
 .cards .more { aspect-ratio: auto; padding: 1.25rem; }
 .cards h3 { margin: .75rem 0 0; font: 700 1.625rem/1.2 "Barlow Condensed", sans-serif; }
 .cards p { margin: .125rem 0 0; font-size: .9375rem; line-height: 1.65; }
-.cards li { position: relative; }
+.cards li { position: relative; display: flex; flex-direction: column; }
+.cards p:has(> .get) { margin-top: auto; }
 /* ป้ายบนปก ให้รู้ทันทีว่ายังโหลดไม่ได้ */
 .cards .soon { position: absolute; top: .75rem; left: .75rem; margin: 0; padding: .125rem .625rem; border-radius: 4px; background: #fff; color: var(--black); font-size: .8125rem; font-weight: 600; }
 .cards :not(img, .more).card-cover { padding-top: 3.5rem; }
