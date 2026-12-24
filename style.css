@@ -45,7 +45,6 @@ body:has(.back) header { position: sticky; top: 0; z-index: 1; max-width: none; 
 img.card-cover { padding: 0; }
 .card-cover em { font-style: normal; }
 .parts { background: var(--sun); color: var(--black); } .parts em { color: var(--past); }
-.sva { background: var(--present); color: #fff; } .sva em { color: var(--sun); }
 .voice { background: var(--past); color: #fff; } .voice em { color: var(--sand); }
 .subj { background: var(--violet); color: #fff; } .subj em { color: var(--sun); }
 .inv { background: var(--night); color: #fff; } .inv em { color: var(--cyan); }
