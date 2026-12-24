@@ -29,8 +29,7 @@ body:has(.back) header { position: sticky; top: 0; z-index: 1; max-width: none; 
 
 .hero { background: var(--hero); color: #fff; overflow: hidden; }
 .hero-in { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 3rem; align-items: center; padding-top: 4rem; }
-.hero h1 { margin: 0 0 1rem; font-size: clamp(2.25rem, 5.6vw, 4rem); font-weight: 600; line-height: 1.35; }
-.hero p { margin: 0; max-width: 28em; font-size: 1.1875rem; }
+.hero h1 { margin: 0; font-size: clamp(2.25rem, 5.6vw, 4rem); font-weight: 600; line-height: 1.35; }
 .hero-in > div:first-child { padding-bottom: 4rem; }
 /* หน้าชีตซ้อนกัน ขอบล่างจมหายไปกับขอบ hero */
 .fan { position: relative; aspect-ratio: 1 / .88; }
@@ -83,6 +82,14 @@ li::marker { color: var(--soft); }
 footer { padding-bottom: 2rem; }
 footer p { margin: 0; color: var(--soft); font-size: .9375rem; }
 footer p:first-child { padding-top: 1.5rem; border-top: 1px solid var(--line); }
+
+.legal a { margin-right: 1.25rem; display: inline-block; padding: .375rem 0; }
+.doc { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+.doc h1 { margin: 0; font-size: clamp(1.75rem, 5vw, 2.5rem); font-weight: 600; line-height: 1.4; }
+.doc h2 { margin: 2.25rem 0 .5rem; font-size: 1.375rem; font-weight: 600; line-height: 1.5; }
+.doc p { margin: 0 0 .75rem; }
+.doc ul { margin: 0 0 .75rem; padding-left: 1.25rem; }
+.doc .date { margin-bottom: 1.5rem; color: var(--soft); font-size: .9375rem; }
 
 @media (max-width: 46rem) {
   .sheet { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding-top: 1.5rem; }
