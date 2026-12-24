@@ -7,12 +7,16 @@
 <meta name="description" content="ชีตไวยากรณ์ภาษาอังกฤษ โหลดเป็น PDF โดยนายกฤติพงศ์ กุลวงษ์">
 <meta name="author" content="นายกฤติพงศ์ กุลวงษ์">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 3'><path fill='%23bc3f1b' d='M0 0h1v3H0z'/><path fill='%230a7a5e' d='M1 0h1v3H1z'/><path fill='%233442a6' d='M2 0h1v3H2z'/></svg>">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
+<script src="theme.js?v=3"></script>
 </head>
 <body>
 <header>
   <a class="brand" href="./">ชีตภาษาอังกฤษ</a>
-  <a href="./#sheets">ชีตทั้งหมด</a>
+  <form class="theme" role="radiogroup" aria-label="โหมดสี" autocomplete="off">
+    <label><input type="radio" name="theme" value="light" checked><span>สว่าง</span></label>
+    <label><input type="radio" name="theme" value="dark"><span>มืด</span></label>
+  </form>
 </header>
 <main>
   <section class="hero">
@@ -20,7 +24,6 @@
       <div>
         <h1>ชีตไวยากรณ์<br>ภาษาอังกฤษ</h1>
         <p>แยกเป็นเรื่อง โหลดเป็น PDF ไปอ่านหรือพิมพ์ทำแบบฝึกหัดได้เลย</p>
-        <a class="btn" href="#sheets">ดูชีตทั้งหมด</a>
       </div>
       <div class="fan" aria-hidden="true">
         <img src="img/12-tenses-p14.webp" alt="" width="910" height="1287">
@@ -29,7 +32,7 @@
       </div>
     </div>
   </section>
-  <section class="all" id="sheets" aria-labelledby="all">
+  <section class="all" aria-labelledby="all">
     <h2 id="all">ชีตทั้งหมด</h2>
     <!-- เมื่อชีตเรื่องใหม่เสร็จ:
          1. ใส่ PDF ใน files/ และภาพหน้าชีตใน img/
