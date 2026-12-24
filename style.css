@@ -3,20 +3,74 @@
 @font-face { font-family: "Barlow Condensed"; src: url(fonts/BarlowCondensed-Bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
 
 /* สีเดียวกับในชีต */
-:root { --ink: #1b2230; --soft: #525b6b; --line: #d5dae2; --paper: #fff; --past: #bc3f1b; --present: #0a7a5e; --future: #3442a6; --future-dark: #262f86; }
+:root { --ink: #1b2230; --soft: #525b6b; --line: #d5dae2; --paper: #fff; --past: #bc3f1b; --present: #0a7a5e; --future: #3442a6; --future-dark: #262f86; --night: #131a54; --violet: #5a3fb0; --sun: #ffd23f; --sand: #f9d48b; --mint: #cfebdd; --cyan: #3fe3ee; }
 
 * { box-sizing: border-box; }
 html, body { overflow-x: clip; }
 body { margin: 0; color: var(--ink); background: var(--paper); font: 400 1.0625rem/1.75 "Plex Thai", sans-serif; border-top: 12px solid; border-image: linear-gradient(90deg, var(--past) 33.33%, var(--present) 0 66.66%, var(--future) 0) 1; }
-header, main, footer { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
-header { padding-top: 2.5rem; padding-bottom: 1.5rem; }
-h1 { margin: 0; font-size: 1.5rem; font-weight: 600; line-height: 1.5; }
+header, .hero-in, .all, .sheet, footer { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-top: 1rem; padding-bottom: 1rem; }
+.brand { color: inherit; font-size: 1.25rem; font-weight: 600; text-decoration: none; }
 img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
 a { color: var(--future); }
 a:focus-visible, .pages:focus-visible { outline: 3px solid var(--future); outline-offset: 3px; }
 
-.sheet { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2.5rem 4rem; align-items: center; padding: 2.5rem 0 4rem; border-top: 1px solid var(--line); }
-.sheet h2 { margin: 0 0 .75rem; font: 700 clamp(4rem, 11vw, 7rem)/.95 "Barlow Condensed", sans-serif; }
+.hero { background: var(--future); color: #fff; overflow: hidden; }
+.hero-in { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 3rem; align-items: center; padding-top: 4rem; }
+.hero h1 { margin: 0 0 1rem; font-size: clamp(2.25rem, 5.6vw, 4rem); font-weight: 600; line-height: 1.35; }
+.hero p { margin: 0 0 2rem; max-width: 28em; font-size: 1.1875rem; }
+.hero .btn { display: inline-block; background: var(--sun); color: var(--ink); }
+.hero .btn:hover { background: #fff; }
+.hero .btn:focus-visible { outline-color: #fff; }
+.hero-in > div:first-child { padding-bottom: 4rem; }
+/* หน้าชีตซ้อนกัน ขอบล่างจมหายไปกับขอบ hero */
+.fan { position: relative; height: 26rem; }
+.fan img { position: absolute; top: 0; left: 50%; width: 19rem; border: 0; transform-origin: 50% 100%; box-shadow: 0 0 1.5rem rgb(19 26 84 / .35); }
+.fan img:nth-child(1) { transform: translateX(-50%) rotate(-11deg); }
+.fan img:nth-child(2) { transform: translateX(-50%) rotate(11deg); }
+.fan img:nth-child(3) { transform: translateX(-50%); }
+
+.all { padding-top: 3.5rem; padding-bottom: 4rem; }
+.all h2 { margin: 0 0 1.5rem; font-size: 1.75rem; font-weight: 600; line-height: 1.5; }
+.cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5rem 1.5rem; margin: 0; padding: 0; list-style: none; }
+.card-cover { aspect-ratio: 910 / 1287; padding: 1.25rem; font: 700 2.25rem/1.1 "Barlow Condensed", "Plex Thai", sans-serif; }
+img.card-cover { padding: 0; }
+.card-cover em { font-style: normal; }
+.parts { background: var(--sun); } .parts em { color: var(--past); }
+.sva { background: var(--present); color: #fff; } .sva em { color: var(--sun); }
+.voice { background: var(--past); color: #fff; } .voice em { color: var(--sand); }
+.subj { background: var(--violet); color: #fff; } .subj em { color: var(--sun); }
+.inv { background: var(--night); color: #fff; } .inv em { color: var(--cyan); }
+.clause { background: var(--mint); } .clause em { color: var(--present); }
+.more { border: 2px dashed var(--line); color: var(--soft); font: 400 1.0625rem/1.75 "Plex Thai", sans-serif; }
+.cards h3 { margin: .75rem 0 0; font: 700 1.625rem/1.2 "Barlow Condensed", sans-serif; }
+.cards p { margin: .125rem 0 0; font-size: .9375rem; line-height: 1.65; }
+.cards .soon { color: var(--soft); }
+.card-link { display: block; color: inherit; text-decoration: none; }
+.card-link:hover h3 { color: var(--future); text-decoration: underline; text-underline-offset: .15em; }
+
+.sheet { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2.5rem 4rem; align-items: center; padding-top: 2.5rem; padding-bottom: 4rem; }
+.sheet h1 { margin: 0 0 .75rem; font: 700 clamp(4rem, 11vw, 7rem)/.95 "Barlow Condensed", sans-serif; }
+.info p { margin: 0; max-width: 34em; }
+.info ul { margin: 1.25rem 0 2rem; padding-left: 1.25rem; }
+li::marker { color: var(--soft); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; }
+.btn { padding: .75rem 2rem; background: var(--future); color: #fff; font-weight: 600; font-size: 1.1875rem; text-decoration: none; white-space: nowrap; border-radius: 4px; }
+.btn:hover { background: var(--future-dark); }
+.btn:active { transform: translateY(1px); }
+.open { padding: .5rem 0; text-underline-offset: .3em; white-space: nowrap; }
+.info .meta { margin-top: 1rem; color: var(--soft); font-size: .9375rem; }
+.pages { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+
+footer { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-top: 1rem; padding-bottom: 1rem; }
+.brand { color: inherit; font-size: 1.25rem; font-weight: 600; text-decoration: none; }
+img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+a { color: var(--future); }
+a:focus-visible, .pages:focus-visible { outline: 3px solid var(--future); outline-offset: 3px; }
+
+.sheet { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2.5rem 4rem; align-items: center; padding-top: 2.5rem; padding-bottom: 4rem; }
+.sheet h1 { margin: 0 0 .75rem; font: 700 clamp(4rem, 11vw, 7rem)/.95 "Barlow Condensed", sans-serif; }
 .info p { margin: 0; max-width: 34em; }
 .info ul { margin: 1.25rem 0 2rem; padding-left: 1.25rem; }
 li::marker { color: var(--soft); }
@@ -39,9 +93,14 @@ footer p { margin: 0; color: var(--soft); font-size: .9375rem; }
 footer p:first-child { padding-top: 1.5rem; border-top: 1px solid var(--line); }
 
 @media (max-width: 46rem) {
-  header { padding-top: 1.5rem; padding-bottom: 1rem; }
   .sheet { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding-top: 1.5rem; }
   .pages { grid-template-columns: repeat(4, 60vw); overflow-x: auto; gap: 1rem; padding-bottom: .75rem; }
   .btn { flex: 1 0 auto; text-align: center; }
-  .next ul { grid-template-columns: minmax(0, 1fr); }
+  .hero-in { grid-template-columns: minmax(0, 1fr); padding-top: 2.5rem; gap: 2.5rem; }
+  .hero-in > div:first-child { padding-bottom: 0; }
+  .fan { height: 60vw; }
+  .fan img { width: 48vw; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; }
+  .card-cover { padding: .875rem; font-size: clamp(1.375rem, 7vw, 2.25rem); }
+  .more { font-size: 1rem; }
 }

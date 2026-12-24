@@ -11,45 +11,78 @@
 </head>
 <body>
 <header>
-  <h1>ชีตภาษาอังกฤษ</h1>
+  <a class="brand" href="./">ชีตภาษาอังกฤษ</a>
+  <a href="./#sheets">ชีตทั้งหมด</a>
 </header>
 <main>
-  <!-- เพิ่มชีตใหม่: คัดลอก <article> ทั้งก้อน เปลี่ยนไฟล์ใน files/ และ img/ แล้วลบเรื่องนั้นออกจากรายการ "เรื่องต่อไป" -->
-  <article class="sheet" id="12-tenses">
-    <a class="cover" href="files/12-tenses.pdf" tabindex="-1" aria-hidden="true"><img src="img/12-tenses-cover.webp" alt="" width="910" height="1287"></a>
-    <div class="info">
-      <h2 lang="en">12 Tenses</h2>
-      <p>วิธีสร้างโครงสร้างครบทั้ง 12 tense แยกสีตามอดีต ปัจจุบัน และอนาคต</p>
-      <ul>
-        <li>ทุก tense มีโครงสร้าง วิธีใช้ ที่มักใช้ผิด และแบบฝึกหัด</li>
-        <li>แบบทดสอบรวม 12 tense</li>
-        <li>ข้อสอบแนว NETSAT, A-Level และ CU-TEP 50 ข้อ</li>
-        <li>ตารางกริยา 3 ช่อง</li>
-        <li>เฉลยเริ่มหน้า 43</li>
-      </ul>
-      <div class="actions">
-        <a class="btn" href="files/12-tenses.pdf" download="12-tenses.pdf">โหลด PDF</a>
-        <a class="open" href="files/12-tenses.pdf">เปิดอ่านในเว็บ</a>
+  <section class="hero">
+    <div class="hero-in">
+      <div>
+        <h1>ชีตไวยากรณ์<br>ภาษาอังกฤษ</h1>
+        <p>แยกเป็นเรื่อง โหลดเป็น PDF ไปอ่านหรือพิมพ์ทำแบบฝึกหัดได้เลย</p>
+        <a class="btn" href="#sheets">ดูชีตทั้งหมด</a>
       </div>
-      <p class="meta">46 หน้า ขนาด A4 ไฟล์ 415 KB</p>
+      <div class="fan" aria-hidden="true">
+        <img src="img/12-tenses-p14.webp" alt="" width="910" height="1287">
+        <img src="img/12-tenses-p24.webp" alt="" width="910" height="1287">
+        <img src="img/12-tenses-cover.webp" alt="" width="910" height="1287">
+      </div>
     </div>
-    <div class="pages" role="region" aria-label="ตัวอย่างหน้าในชีต 12 Tenses" tabindex="0">
-      <a href="files/12-tenses.pdf#page=4"><img src="img/12-tenses-p04.webp" alt="หน้า 4 Present Simple" width="910" height="1287" loading="lazy"></a>
-      <a href="files/12-tenses.pdf#page=14"><img src="img/12-tenses-p14.webp" alt="หน้า 14 Past Simple" width="910" height="1287" loading="lazy"></a>
-      <a href="files/12-tenses.pdf#page=24"><img src="img/12-tenses-p24.webp" alt="หน้า 24 Future Simple" width="910" height="1287" loading="lazy"></a>
-      <a href="files/12-tenses.pdf#page=38"><img src="img/12-tenses-p38.webp" alt="หน้า 38 ข้อสอบแนว NETSAT" width="910" height="1287" loading="lazy"></a>
-    </div>
-  </article>
-  <section class="next" aria-labelledby="next">
-    <h2 id="next">เรื่องต่อไป</h2>
-    <p>ยังไม่เปิดให้โหลด เสร็จแล้วจะเพิ่มไว้ในหน้านี้</p>
-    <ul>
-      <li><b lang="en">Parts of Speech</b> ชนิดของคำ</li>
-      <li><b lang="en">Subject-Verb Agreement</b> การใช้กริยาให้ตรงกับประธาน</li>
-      <li><b lang="en">Active &amp; Passive Voice</b> ประธานเป็นผู้ทำ หรือเป็นผู้ถูกกระทำ</li>
-      <li><b lang="en">Subjunctive</b> รูปกริยาในเรื่องสมมติและคำแนะนำ</li>
-      <li><b lang="en">Inversion</b> การสลับกริยาช่วยมาไว้หน้าประธาน</li>
-      <li><b lang="en">Clauses</b> อนุประโยคแต่ละแบบ</li>
+  </section>
+  <section class="all" id="sheets" aria-labelledby="all">
+    <h2 id="all">ชีตทั้งหมด</h2>
+    <!-- เมื่อชีตเรื่องใหม่เสร็จ:
+         1. ใส่ PDF ใน files/ และภาพหน้าชีตใน img/
+         2. คัดลอก 12-tenses.html เป็นหน้าของเรื่องนั้น แล้วแก้ข้อความกับชื่อไฟล์
+         3. เปลี่ยน <li> ของเรื่องนั้นให้เหมือน <li> ของ 12 Tenses -->
+    <ul class="cards">
+      <li>
+        <a class="card-link" href="12-tenses.html">
+          <img class="card-cover" src="img/12-tenses-cover.webp" alt="" width="910" height="1287">
+          <h3 lang="en">12 Tenses</h3>
+        </a>
+        <p>โครงสร้างและวิธีใช้ครบทุก tense 46 หน้า พร้อมเฉลย</p>
+        <p><a href="files/12-tenses.pdf" download="12-tenses.pdf" aria-label="โหลด PDF 12 Tenses">โหลด PDF</a></p>
+      </li>
+      <li>
+        <div class="card-cover parts" lang="en" aria-hidden="true">She <em>quickly</em> read the long letter.</div>
+        <h3 lang="en">Parts of Speech</h3>
+        <p>ชนิดของคำ</p>
+        <p class="soon">เร็ว ๆ นี้</p>
+      </li>
+      <li>
+        <div class="card-cover sva" lang="en" aria-hidden="true">Each of the boys <em>has</em> a ticket.</div>
+        <h3 lang="en">Subject-Verb Agreement</h3>
+        <p>การใช้กริยาให้ตรงกับประธาน</p>
+        <p class="soon">เร็ว ๆ นี้</p>
+      </li>
+      <li>
+        <div class="card-cover voice" lang="en" aria-hidden="true">The bridge <em>was built</em> in 1932.</div>
+        <h3 lang="en">Active &amp; Passive Voice</h3>
+        <p>ประธานเป็นผู้ทำ หรือเป็นผู้ถูกกระทำ</p>
+        <p class="soon">เร็ว ๆ นี้</p>
+      </li>
+      <li>
+        <div class="card-cover subj" lang="en" aria-hidden="true">If I <em>were</em> you, I would wait.</div>
+        <h3 lang="en">Subjunctive</h3>
+        <p>รูปกริยาในเรื่องสมมติและคำแนะนำ</p>
+        <p class="soon">เร็ว ๆ นี้</p>
+      </li>
+      <li>
+        <div class="card-cover inv" lang="en" aria-hidden="true">Never <em>have I</em> seen such a view.</div>
+        <h3 lang="en">Inversion</h3>
+        <p>การสลับกริยาช่วยมาไว้หน้าประธาน</p>
+        <p class="soon">เร็ว ๆ นี้</p>
+      </li>
+      <li>
+        <div class="card-cover clause" lang="en" aria-hidden="true">The film <em>that we saw</em> was long.</div>
+        <h3 lang="en">Clauses</h3>
+        <p>อนุประโยคแต่ละแบบ</p>
+        <p class="soon">เร็ว ๆ นี้</p>
+      </li>
+      <li>
+        <div class="card-cover more">และเรื่องอื่น ๆ ที่จะเพิ่มในอนาคต</div>
+      </li>
     </ul>
   </section>
 </main>
