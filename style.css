@@ -76,6 +76,8 @@ li::marker { color: var(--soft); }
 .btn:active { transform: translateY(1px); }
 .open { padding: .5rem 0; text-underline-offset: .3em; white-space: nowrap; }
 .info .meta { margin-top: 1rem; color: var(--soft); font-size: .9375rem; }
+.info .updated { margin-top: 0; }
+.cards .updated { color: var(--soft); font-size: .8125rem; }
 .pages { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
 .pages a { color: var(--ink); font-size: .9375rem; text-decoration: none; }
 .pages a:hover { color: var(--link); text-decoration: underline; }
